@@ -12,5 +12,9 @@
         <module name="Module6.4" />
       </profile>
     </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="Module7.3" target="21" />
+      <module name="Module7.5" target="21" />
+    </bytecodeTargetLevel>
   </component>
 </project>
