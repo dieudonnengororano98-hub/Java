@@ -10,6 +10,7 @@
         <module name="Module6" />
         <module name="Module" />
         <module name="Module6.4" />
+        <module name="Mudole6.3" />
       </profile>
     </annotationProcessing>
   </component>
