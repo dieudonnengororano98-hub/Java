@@ -1,8 +1,9 @@
 package app;
 
-
 import dao.CurrencyDao;
+import dao.TransactionDao;
 import entity.Currency;
+import entity.Transaction;
 import javafx.application.Application;
 import javafx.geometry.Insets;
 import javafx.scene.Scene;
@@ -15,6 +16,7 @@ import java.util.List;
 public class MainApp extends Application {
 
     private final CurrencyDao dao = new CurrencyDao();
+    private final TransactionDao transactionDao = new TransactionDao();
 
     private final TextField amountField = new TextField();
     private final ComboBox<Currency> fromBox = new ComboBox<>();
@@ -73,6 +75,11 @@ public class MainApp extends Application {
             double result = amount / from.getRate() * to.getRate();
             resultLabel.setText(String.format("%.2f %s", result, to.getAbbreviation()));
             errorLabel.setText("");
+            try {
+                transactionDao.persist(new Transaction(amount, from, to));
+            } catch (Exception e) {
+                errorLabel.setText("Conversion done, but the transaction could not be saved.");
+            }
         } catch (NumberFormatException e) {
             errorLabel.setText("Amount must be a number.");
         }
