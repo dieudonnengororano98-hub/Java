@@ -13,6 +13,7 @@
         <module name="Module" />
         <module name="Module6.4" />
         <module name="Module8.2" />
+        <module name="Module8.3" />
       </profile>
     </annotationProcessing>
   </component>

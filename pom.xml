@@ -15,6 +15,7 @@
         <module>Mudole6.3</module>
         <module>Module8.1</module>
         <module>Module8.2</module>
+        <module>Module8.3</module>
     </modules>
 
     <properties>
