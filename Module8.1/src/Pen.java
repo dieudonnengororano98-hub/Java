@@ -1,5 +1,3 @@
-package main.java.org.example;
-
 public class Pen {
 
     public enum Color {
