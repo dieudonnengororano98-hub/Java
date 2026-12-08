@@ -5,3 +5,6 @@ public static double meanWithReduce(int[] numbers) {
     int sum = Arrays.stream(numbers).reduce(0, (acc, n) -> acc + n);
     return (double) sum / numbers.length;
 }
+
+void main() {
+}
